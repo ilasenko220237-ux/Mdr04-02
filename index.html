@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhotoApp - Your Life A Photo</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts (Montserrat) -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Навигационная панель (сворачивается на lg и меньше) -->
+    <nav class="navbar navbar-expand-xl fixed-top">
+        <div class="container">
+            <!-- Логотип -->
+            <a class="navbar-brand" href="#">
+                <i class="fas fa-camera-retro fa-2x"></i>
+            </a>
+            
+            <!-- Кнопка гамбургер (видна на lg и меньше) -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <!-- Меню навигации -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">HOME</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" 
+                           data-bs-toggle="dropdown" aria-expanded="false">
+                            PHOTOAPP
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="#features">Features</a></li>
+                            <li><a class="dropdown-item" href="#design">Design</a></li>
+                            <li><a class="dropdown-item" href="#community">Community</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#download">Download</a></li>
+                        </ul>
+                    </li>                    <li class="nav-item">
+                        <a class="nav-link" href="#design">DESIGN</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#download">DOWNLOAD</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section с Carousel -->
+    <header id="home" class="hero-section">
+        <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+            </div>
+            
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="v10.1.png" class="d-block w-100" alt="Sunset">
+                    <div class="carousel-caption">
+                        <h1 class="display-5 fw-bold mb-2 tracking-wide">YOUR LIFE, A PHOTO</h1>
+                        <p class="mb-4 small text-uppercase ls-2">print your life in a simple photo</p>
+                        <button type="button" class="btn btn-custom" data-bs-toggle="modal" data-bs-target="#startModal">
+                            GET STARTED
+                        </button>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="v10.5.png" class="d-block w-100" alt="Taking Photo">
+                    <div class="carousel-caption">
+                        <h1 class="display-5 fw-bold mb-2 tracking-wide">CAPTURE MOMENTS</h1>
+                        <p class="mb-4 small text-uppercase ls-2">every moment matters</p>
+                        <button type="button" class="btn btn-custom" data-bs-toggle="modal" data-bs-target="#startModal">
+                            GET STARTED
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+                <div class="social-icons mt-4">
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+            <a href="#"><i class="fab fa-dribbble"></i></a>
+        </div>
+    </header>
+
+    <!-- Section: Represent Your Life -->
+    <section id="features" class="py-5 bg-white">
+        <div class="container py-5">
+            <div class="row align-items-center">
+                <!-- На XL: текст слева, фото справа -->
+                <!-- На LG: фото сверху, текст снизу -->
+                <div class="col-lg-6 mb-4 mb-lg-0 order-lg-1 order-2">
+                    <h5 class="text-custom fw-bold text-uppercase ls-2 mb-4">
+                        Rappresent your life with a<br>simple photo
+                    </h5>
+                    <p class="text-muted mb-4">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+                    </p>
+                    <button type="button" class="btn btn-custom-sm" data-bs-toggle="modal" data-bs-target="#featureModal">
+                        GET STARTED
+                    </button>
+                </div>
+                <div class="col-lg-6 text-center order-lg-2 order-1 mb-4 mb-lg-0">
+                    <img src="v10.3.png" alt="Phone with app" class="img-fluid phone-mockup">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Design с каруселью -->
+    <section id="design" class="py-5 bg-light-subtle">
+        <div class="container py-5">
+            <div class="row align-items-center">
+                <!-- На XL: фото слева, текст справа -->
+                <!-- На LG: текст сверху, фото снизу -->
+                <div class="col-lg-6 mb-4 mb-lg-0 order-lg-1 order-2">
+                    <img src="v10.4.png" alt="Phone screen" class="img-fluid phone-mockup-2">
+                </div>
+                <div class="col-lg-6 ps-lg-5 order-lg-2 order-1">
+                    <h5 class="text-custom fw-bold text-uppercase ls-2 mb-3">DESIGN</h5>
+                    <p class="text-muted mb-4">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+                    </p>
+                    <button type="button" class="btn btn-custom-sm" data-bs-toggle="modal" data-bs-target="#designModal">
+                        LEARN MORE
+                    </button>
+                    
+                    <div class="mt-4 text-muted small">                        01/05 <br>
+                        <i class="fas fa-chevron-left me-2"></i> <i class="fas fa-chevron-right"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Карусель с фото (Компонент Bootstrap 1) -->
+            <div class="row mt-5">
+                <div class="col-12">
+                    <div id="photoCarousel" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <div class="row">
+                                    <div class="col-md-4 text-center mb-3">
+                                        <i class="fas fa-camera-retro fa-3x text-custom mb-3"></i>
+                                        <h6 class="fw-bold text-uppercase ls-2">OUR COMMUNITY</h6>
+                                        <p class="small text-muted">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <img src="v10.2.png" alt="VW Van" class="img-fluid rounded shadow-sm">
+                                    </div>
+                                    <div class="col-md-4">
+                                        <img src="v10.jpg" alt="Autumn leaves" class="img-fluid rounded shadow-sm">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="row">
+                                    <div class="col-md-4 text-center mb-3">
+                                        <i class="fas fa-photo-video fa-3x text-custom mb-3"></i>
+                                        <h6 class="fw-bold text-uppercase ls-2">PHOTOGRAPHY</h6>
+                                        <p class="small text-muted">Capture beautiful moments.</p>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <img src="v10.1.png" alt="Landscape" class="img-fluid rounded shadow-sm">
+                                    </div>
+                                    <div class="col-md-4">
+                                        <img src="v10.5.png" alt="Taking photo" class="img-fluid rounded shadow-sm">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#photoCarousel" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon"></span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#photoCarousel" data-bs-slide="next">
+                            <span class="carousel-control-next-icon"></span>
+                        </button>
+                    </div>
+                </div>            </div>
+        </div>
+    </section>
+
+    <!-- Section: Subscribe -->
+    <section class="subscribe-section py-5 d-flex align-items-center justify-content-center text-center">
+        <div class="container">
+            <h4 class="text-white fw-bold text-uppercase ls-2 mb-4">SUBSCRIBE TO US COMMUNITY</h4>
+            <!-- Аккордеон (Компонент Bootstrap 2) -->
+            <div class="accordion accordion-flush w-50 mx-auto mb-4" id="accordionFlushExample">
+                <div class="accordion-item bg-transparent">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed bg-white text-dark" type="button" 
+                                data-bs-toggle="collapse" data-bs-target="#flush-collapseOne">
+                            Why subscribe?
+                        </button>
+                    </h2>
+                    <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                        <div class="accordion-body text-dark">Get exclusive updates and features!</div>
+                    </div>
+                </div>
+            </div>
+            <div class="input-group w-50 mx-auto">
+                <input type="email" class="form-control border-0 rounded-0 py-2" placeholder="YOUR EMAIL">
+                <button class="btn btn-custom border-0 rounded-0" type="button">
+                    <i class="fas fa-check"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Download -->
+    <footer id="download" class="py-5 text-center bg-light-subtle">
+        <div class="container">
+            <h6 class="fw-bold text-uppercase ls-2 mb-3">DOWNLOAD IT</h6>
+            <p class="text-muted small mb-4 mx-auto" style="max-width: 600px;">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </p>
+            
+            <div class="d-flex justify-content-center gap-3 mb-5 flex-wrap">
+                <a href="#" class="btn btn-custom-sm">
+                    <i class="fab fa-apple me-2"></i> APPLE STORE
+                </a>
+                <a href="#" class="btn btn-custom-sm">
+                    <i class="fab fa-android me-2"></i> PLAY STORE
+                </a>
+            </div>
+
+            <div class="d-flex justify-content-center gap-4 mb-2 small text-muted flex-wrap">
+                <a href="#" class="text-decoration-none text-muted">CREDITS</a>                <a href="#" class="text-decoration-none text-muted">PRIVACY</a>
+                <a href="#" class="text-decoration-none text-muted">OUR TEAMS</a>
+            </div>
+            <p class="small text-muted">Copyright by phototime - all right reserved</p>
+            <i class="fas fa-camera-retro text-custom fa-lg mt-3"></i>
+        </div>
+    </footer>
+
+    <!-- Модальное окно 1: Get Started -->
+    <div class="modal fade" id="startModal" tabindex="-1" aria-labelledby="startModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="startModalLabel">Get Started</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Ready to start capturing your memories? Download PhotoApp now!</p>
+                    <img src="v10.3.png" alt="App" class="img-fluid rounded">
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-custom">Download Now</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Модальное окно 2: Feature Details -->
+    <div class="modal fade" id="featureModal" tabindex="-1" aria-labelledby="featureModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="featureModalLabel">Features</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="fas fa-check text-custom me-2"></i> Easy photo editing</li>
+                        <li class="mb-2"><i class="fas fa-check text-custom me-2"></i> Share with friends</li>
+                        <li class="mb-2"><i class="fas fa-check text-custom me-2"></i> Cloud storage</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Модальное окно 3: Design Details -->
+    <div class="modal fade" id="designModal" tabindex="-1" aria-labelledby="designModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="designModalLabel">Design Philosophy</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>We believe in simplicity and elegance. Our design helps you focus on what matters - your photos.</p>
+                    <img src="v10.4.png" alt="Design" class="img-fluid rounded">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
